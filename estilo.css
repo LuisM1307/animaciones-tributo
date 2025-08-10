@@ -1,0 +1,11 @@
+#hero{
+    /* object-fit: cover; */
+    width: 300px;
+    height: 300px;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+body{
+    background-color: gray;
+    /* overflow: hidden; */
+}
